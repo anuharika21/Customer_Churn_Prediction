@@ -1,0 +1,13 @@
+2026-11-29 16:20:56,185 - INFO - Customer Churn Prediction Started
+2026-11-29 16:20:56,219 - INFO - Training data size: (5634, 19)
+2026-11-29 16:20:56,219 - INFO - Testing data size: (1409, 19)
+2026-11-29 16:20:56,219 - INFO - Preprocessing Started
+2026-11-29 16:20:56,253 - INFO - Processed training shape: (5634, 30)
+2026-11-29 16:20:56,253 - INFO - Processed testing shape: (1409, 30)
+2026-11-29 16:20:56,253 - INFO - Preprocessing Completed
+2026-11-29 16:20:56,253 - INFO - SMOTE Data Balancing Started
+2026-11-29 16:20:56,311 - INFO - Balanced training shape: (8278, 30)
+2026-11-29 16:20:56,311 - INFO - SMOTE Data Balancing Completed
+2026-11-29 16:20:56,311 - INFO - Model Training Started
+2026-11-29 16:21:18,713 - INFO - Best model and preprocessing saved successfully
+2026-11-29 16:21:18,713 - INFO - Model Training Completed

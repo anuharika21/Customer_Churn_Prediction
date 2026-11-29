@@ -1,0 +1,72 @@
+2026-11-29 16:03:09,254 - INFO - IQR Capping Technique
+2026-11-29 16:03:09,257 - INFO - IQR Capping Technique Completed
+2026-11-29 16:03:09,510 - INFO - Saved outlier plot: plot_outliers/SeniorCitizen_iqr.png
+2026-11-29 16:03:09,751 - INFO - Zscore Capping Technique
+2026-11-29 16:03:09,755 - INFO - Zscore Capping Technique Completed
+2026-11-29 16:03:09,947 - INFO - Saved outlier plot: plot_outliers/SeniorCitizen_zscore.png
+2026-11-29 16:03:10,764 - INFO - MAD Capping Technique
+2026-11-29 16:03:10,773 - INFO - MAD Capping Technique Completed
+2026-11-29 16:03:11,021 - INFO - Saved outlier plot: plot_outliers/SeniorCitizen_mad.png
+2026-11-29 16:03:11,422 - INFO - Percentile Capping Technique
+2026-11-29 16:03:11,426 - INFO - Percentile Capping Technique Completed
+2026-11-29 16:03:11,567 - INFO - Saved outlier plot: plot_outliers/SeniorCitizen_percentile.png
+2026-11-29 16:03:11,835 - INFO - Winsorizing Technique
+2026-11-29 16:03:11,839 - INFO - Winsorizing Technique Completed
+2026-11-29 16:03:12,002 - INFO - Saved outlier plot: plot_outliers/SeniorCitizen_winsor.png
+2026-11-29 16:03:12,277 - INFO - Clipping Technique
+2026-11-29 16:03:12,279 - INFO - Clipping Technique Completed
+2026-11-29 16:03:12,407 - INFO - Saved outlier plot: plot_outliers/SeniorCitizen_clip.png
+2026-11-29 16:03:12,796 - INFO - IQR Capping Technique
+2026-11-29 16:03:12,799 - INFO - IQR Capping Technique Completed
+2026-11-29 16:03:12,925 - INFO - Saved outlier plot: plot_outliers/tenure_iqr.png
+2026-11-29 16:03:13,110 - INFO - Zscore Capping Technique
+2026-11-29 16:03:13,113 - INFO - Zscore Capping Technique Completed
+2026-11-29 16:03:13,245 - INFO - Saved outlier plot: plot_outliers/tenure_zscore.png
+2026-11-29 16:03:13,425 - INFO - MAD Capping Technique
+2026-11-29 16:03:13,428 - INFO - MAD Capping Technique Completed
+2026-11-29 16:03:13,560 - INFO - Saved outlier plot: plot_outliers/tenure_mad.png
+2026-11-29 16:03:13,747 - INFO - Percentile Capping Technique
+2026-11-29 16:03:13,750 - INFO - Percentile Capping Technique Completed
+2026-11-29 16:03:13,920 - INFO - Saved outlier plot: plot_outliers/tenure_percentile.png
+2026-11-29 16:03:14,219 - INFO - Winsorizing Technique
+2026-11-29 16:03:14,225 - INFO - Winsorizing Technique Completed
+2026-11-29 16:03:14,472 - INFO - Saved outlier plot: plot_outliers/tenure_winsor.png
+2026-11-29 16:03:14,866 - INFO - Clipping Technique
+2026-11-29 16:03:14,869 - INFO - Clipping Technique Completed
+2026-11-29 16:03:15,099 - INFO - Saved outlier plot: plot_outliers/tenure_clip.png
+2026-11-29 16:03:15,492 - INFO - IQR Capping Technique
+2026-11-29 16:03:15,497 - INFO - IQR Capping Technique Completed
+2026-11-29 16:03:15,697 - INFO - Saved outlier plot: plot_outliers/MonthlyCharges_iqr.png
+2026-11-29 16:03:16,144 - INFO - Zscore Capping Technique
+2026-11-29 16:03:16,148 - INFO - Zscore Capping Technique Completed
+2026-11-29 16:03:16,383 - INFO - Saved outlier plot: plot_outliers/MonthlyCharges_zscore.png
+2026-11-29 16:03:16,780 - INFO - MAD Capping Technique
+2026-11-29 16:03:16,783 - INFO - MAD Capping Technique Completed
+2026-11-29 16:03:17,035 - INFO - Saved outlier plot: plot_outliers/MonthlyCharges_mad.png
+2026-11-29 16:03:17,709 - INFO - Percentile Capping Technique
+2026-11-29 16:03:17,719 - INFO - Percentile Capping Technique Completed
+2026-11-29 16:03:18,024 - INFO - Saved outlier plot: plot_outliers/MonthlyCharges_percentile.png
+2026-11-29 16:03:18,477 - INFO - Winsorizing Technique
+2026-11-29 16:03:18,483 - INFO - Winsorizing Technique Completed
+2026-11-29 16:03:18,789 - INFO - Saved outlier plot: plot_outliers/MonthlyCharges_winsor.png
+2026-11-29 16:03:21,252 - INFO - Clipping Technique
+2026-11-29 16:03:21,368 - INFO - Clipping Technique Completed
+2026-11-29 16:03:23,829 - INFO - Saved outlier plot: plot_outliers/MonthlyCharges_clip.png
+2026-11-29 16:03:24,753 - INFO - IQR Capping Technique
+2026-11-29 16:03:24,759 - INFO - IQR Capping Technique Completed
+2026-11-29 16:03:25,059 - INFO - Saved outlier plot: plot_outliers/TotalCharges_iqr.png
+2026-11-29 16:03:25,516 - INFO - Zscore Capping Technique
+2026-11-29 16:03:25,521 - INFO - Zscore Capping Technique Completed
+2026-11-29 16:03:25,730 - INFO - Saved outlier plot: plot_outliers/TotalCharges_zscore.png
+2026-11-29 16:03:26,324 - INFO - MAD Capping Technique
+2026-11-29 16:03:26,328 - INFO - MAD Capping Technique Completed
+2026-11-29 16:03:26,538 - INFO - Saved outlier plot: plot_outliers/TotalCharges_mad.png
+2026-11-29 16:03:26,874 - INFO - Percentile Capping Technique
+2026-11-29 16:03:26,880 - INFO - Percentile Capping Technique Completed
+2026-11-29 16:03:27,055 - INFO - Saved outlier plot: plot_outliers/TotalCharges_percentile.png
+2026-11-29 16:03:27,370 - INFO - Winsorizing Technique
+2026-11-29 16:03:27,375 - INFO - Winsorizing Technique Completed
+2026-11-29 16:03:27,561 - INFO - Saved outlier plot: plot_outliers/TotalCharges_winsor.png
+2026-11-29 16:03:27,870 - INFO - Clipping Technique
+2026-11-29 16:03:27,874 - INFO - Clipping Technique Completed
+2026-11-29 16:03:28,083 - INFO - Saved outlier plot: plot_outliers/TotalCharges_clip.png

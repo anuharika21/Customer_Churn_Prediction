@@ -1,0 +1,414 @@
+2026-11-29 16:03:09,191 - DEBUG - Label Encoding
+2026-11-29 16:03:09,192 - INFO - Before X_train:       gender
+2142  Female
+1623  Female
+6074    Male
+1362    Male
+6754    Male
+2026-11-29 16:03:09,192 - INFO - Before X_test:       gender
+185   Female
+2715    Male
+3825  Female
+1807  Female
+132     Male
+2026-11-29 16:03:09,195 - DEBUG - After Label Encoding
+2026-11-29 16:03:09,195 - INFO - After X_train:       gender
+2142       0
+1623       0
+6074       1
+1362       1
+6754       1
+2026-11-29 16:03:09,195 - INFO - After X_test:       gender
+185        0
+2715       1
+3825       0
+1807       0
+132        1
+2026-11-29 16:03:09,197 - DEBUG - Label Encoding
+2026-11-29 16:03:09,197 - INFO - Before X_train:      Partner
+2142      No
+1623      No
+6074     Yes
+1362      No
+6754      No
+2026-11-29 16:03:09,198 - INFO - Before X_test:      Partner
+185      Yes
+2715      No
+3825     Yes
+1807      No
+132       No
+2026-11-29 16:03:09,200 - DEBUG - After Label Encoding
+2026-11-29 16:03:09,200 - INFO - After X_train:       Partner
+2142        0
+1623        0
+6074        1
+1362        0
+6754        0
+2026-11-29 16:03:09,200 - INFO - After X_test:       Partner
+185         1
+2715        0
+3825        1
+1807        0
+132         0
+2026-11-29 16:03:09,201 - DEBUG - Label Encoding
+2026-11-29 16:03:09,202 - INFO - Before X_train:      Dependents
+2142        Yes
+1623         No
+6074         No
+1362         No
+6754        Yes
+2026-11-29 16:03:09,202 - INFO - Before X_test:      Dependents
+185          No
+2715         No
+3825        Yes
+1807         No
+132          No
+2026-11-29 16:03:09,204 - DEBUG - After Label Encoding
+2026-11-29 16:03:09,205 - INFO - After X_train:       Dependents
+2142           0
+1623           1
+6074           1
+1362           1
+6754           0
+2026-11-29 16:03:09,205 - INFO - After X_test:       Dependents
+185            1
+2715           1
+3825           0
+1807           1
+132            1
+2026-11-29 16:03:09,206 - DEBUG - Label Encoding
+2026-11-29 16:03:09,207 - INFO - Before X_train:      PhoneService
+2142          Yes
+1623          Yes
+6074           No
+1362          Yes
+6754          Yes
+2026-11-29 16:03:09,207 - INFO - Before X_test:      PhoneService
+185            No
+2715          Yes
+3825          Yes
+1807          Yes
+132           Yes
+2026-11-29 16:03:09,209 - DEBUG - After Label Encoding
+2026-11-29 16:03:09,209 - INFO - After X_train:       PhoneService
+2142             0
+1623             0
+6074             1
+1362             0
+6754             0
+2026-11-29 16:03:09,210 - INFO - After X_test:       PhoneService
+185              1
+2715             0
+3825             0
+1807             0
+132              0
+2026-11-29 16:03:09,211 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,211 - INFO - Before X_train:          MultipleLines
+2142                No
+1623               Yes
+6074  No phone service
+1362                No
+6754               Yes
+2026-11-29 16:03:09,212 - INFO - Before X_test:          MultipleLines
+185   No phone service
+2715               Yes
+3825                No
+1807                No
+132                 No
+2026-11-29 16:03:09,213 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,213 - INFO - After X_train:       MultipleLines_No phone service  MultipleLines_Yes
+2142                           False              False
+1623                           False               True
+6074                            True              False
+1362                           False              False
+6754                           False               True
+2026-11-29 16:03:09,214 - INFO - After X_test:       MultipleLines_No phone service  MultipleLines_Yes
+185                             True              False
+2715                           False               True
+3825                           False              False
+1807                           False              False
+132                            False              False
+2026-11-29 16:03:09,214 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,214 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,215 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,215 - INFO - Before X_train:      InternetService
+2142             DSL
+1623     Fiber optic
+6074             DSL
+1362     Fiber optic
+6754             DSL
+2026-11-29 16:03:09,216 - INFO - Before X_test:      InternetService
+185              DSL
+2715              No
+3825              No
+1807     Fiber optic
+132              DSL
+2026-11-29 16:03:09,217 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,217 - INFO - After X_train:       InternetService_Fiber optic  InternetService_No
+2142                        False               False
+1623                         True               False
+6074                        False               False
+1362                         True               False
+6754                        False               False
+2026-11-29 16:03:09,218 - INFO - After X_test:       InternetService_Fiber optic  InternetService_No
+185                         False               False
+2715                        False                True
+3825                        False                True
+1807                         True               False
+132                         False               False
+2026-11-29 16:03:09,218 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,218 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,219 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,219 - INFO - Before X_train:      OnlineSecurity
+2142            Yes
+1623             No
+6074             No
+1362             No
+6754            Yes
+2026-11-29 16:03:09,220 - INFO - Before X_test:            OnlineSecurity
+185                    No
+2715  No internet service
+3825  No internet service
+1807                   No
+132                    No
+2026-11-29 16:03:09,221 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,221 - INFO - After X_train:       OnlineSecurity_No internet service  OnlineSecurity_Yes
+2142                               False                True
+1623                               False               False
+6074                               False               False
+1362                               False               False
+6754                               False                True
+2026-11-29 16:03:09,222 - INFO - After X_test:       OnlineSecurity_No internet service  OnlineSecurity_Yes
+185                                False               False
+2715                                True               False
+3825                                True               False
+1807                               False               False
+132                                False               False
+2026-11-29 16:03:09,222 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,222 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,223 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,223 - INFO - Before X_train:      OnlineBackup
+2142           No
+1623          Yes
+6074           No
+1362           No
+6754          Yes
+2026-11-29 16:03:09,223 - INFO - Before X_test:              OnlineBackup
+185                    No
+2715  No internet service
+3825  No internet service
+1807                   No
+132                    No
+2026-11-29 16:03:09,224 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,225 - INFO - After X_train:       OnlineBackup_No internet service  OnlineBackup_Yes
+2142                             False             False
+1623                             False              True
+6074                             False             False
+1362                             False             False
+6754                             False              True
+2026-11-29 16:03:09,225 - INFO - After X_test:       OnlineBackup_No internet service  OnlineBackup_Yes
+185                              False             False
+2715                              True             False
+3825                              True             False
+1807                             False             False
+132                              False             False
+2026-11-29 16:03:09,225 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,225 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,226 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,227 - INFO - Before X_train:      DeviceProtection
+2142              Yes
+1623               No
+6074               No
+1362               No
+6754               No
+2026-11-29 16:03:09,227 - INFO - Before X_test:          DeviceProtection
+185                    No
+2715  No internet service
+3825  No internet service
+1807                  Yes
+132                    No
+2026-11-29 16:03:09,228 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,229 - INFO - After X_train:       DeviceProtection_No internet service  DeviceProtection_Yes
+2142                                 False                  True
+1623                                 False                 False
+6074                                 False                 False
+1362                                 False                 False
+6754                                 False                 False
+2026-11-29 16:03:09,229 - INFO - After X_test:       DeviceProtection_No internet service  DeviceProtection_Yes
+185                                  False                 False
+2715                                  True                 False
+3825                                  True                 False
+1807                                 False                  True
+132                                  False                 False
+2026-11-29 16:03:09,229 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,229 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,230 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,231 - INFO - Before X_train:      TechSupport
+2142          No
+1623          No
+6074          No
+1362          No
+6754         Yes
+2026-11-29 16:03:09,231 - INFO - Before X_test:               TechSupport
+185                    No
+2715  No internet service
+3825  No internet service
+1807                   No
+132                   Yes
+2026-11-29 16:03:09,232 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,232 - INFO - After X_train:       TechSupport_No internet service  TechSupport_Yes
+2142                            False            False
+1623                            False            False
+6074                            False            False
+1362                            False            False
+6754                            False             True
+2026-11-29 16:03:09,233 - INFO - After X_test:       TechSupport_No internet service  TechSupport_Yes
+185                             False            False
+2715                             True            False
+3825                             True            False
+1807                            False            False
+132                             False             True
+2026-11-29 16:03:09,233 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,233 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,234 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,234 - INFO - Before X_train:      StreamingTV
+2142          No
+1623         Yes
+6074          No
+1362          No
+6754          No
+2026-11-29 16:03:09,235 - INFO - Before X_test:               StreamingTV
+185                    No
+2715  No internet service
+3825  No internet service
+1807                   No
+132                    No
+2026-11-29 16:03:09,236 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,236 - INFO - After X_train:       StreamingTV_No internet service  StreamingTV_Yes
+2142                            False            False
+1623                            False             True
+6074                            False            False
+1362                            False            False
+6754                            False            False
+2026-11-29 16:03:09,236 - INFO - After X_test:       StreamingTV_No internet service  StreamingTV_Yes
+185                             False            False
+2715                             True            False
+3825                             True            False
+1807                            False            False
+132                             False            False
+2026-11-29 16:03:09,237 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,237 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,238 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,238 - INFO - Before X_train:      StreamingMovies
+2142             Yes
+1623             Yes
+6074              No
+1362              No
+6754              No
+2026-11-29 16:03:09,238 - INFO - Before X_test:           StreamingMovies
+185                    No
+2715  No internet service
+3825  No internet service
+1807                   No
+132                    No
+2026-11-29 16:03:09,239 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,240 - INFO - After X_train:       StreamingMovies_No internet service  StreamingMovies_Yes
+2142                                False                 True
+1623                                False                 True
+6074                                False                False
+1362                                False                False
+6754                                False                False
+2026-11-29 16:03:09,240 - INFO - After X_test:       StreamingMovies_No internet service  StreamingMovies_Yes
+185                                 False                False
+2715                                 True                False
+3825                                 True                False
+1807                                False                False
+132                                 False                False
+2026-11-29 16:03:09,240 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,240 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,241 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,242 - INFO - Before X_train:             Contract
+2142        One year
+1623        Two year
+6074  Month-to-month
+1362  Month-to-month
+6754        Two year
+2026-11-29 16:03:09,242 - INFO - Before X_test:             Contract
+185   Month-to-month
+2715  Month-to-month
+3825        Two year
+1807  Month-to-month
+132         Two year
+2026-11-29 16:03:09,243 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,244 - INFO - After X_train:       Contract_One year  Contract_Two year
+2142               True              False
+1623              False               True
+6074              False              False
+1362              False              False
+6754              False               True
+2026-11-29 16:03:09,244 - INFO - After X_test:       Contract_One year  Contract_Two year
+185               False              False
+2715              False              False
+3825              False               True
+1807              False              False
+132               False               True
+2026-11-29 16:03:09,244 - INFO - Encoded X_train shape: (5634, 2)
+2026-11-29 16:03:09,244 - INFO - Encoded X_test shape: (1409, 2)
+2026-11-29 16:03:09,245 - DEBUG - Label Encoding
+2026-11-29 16:03:09,246 - INFO - Before X_train:      PaperlessBilling
+2142               No
+1623              Yes
+6074              Yes
+1362              Yes
+6754              Yes
+2026-11-29 16:03:09,246 - INFO - Before X_test:      PaperlessBilling
+185               Yes
+2715              Yes
+3825               No
+1807               No
+132                No
+2026-11-29 16:03:09,248 - DEBUG - After Label Encoding
+2026-11-29 16:03:09,249 - INFO - After X_train:       PaperlessBilling
+2142                 0
+1623                 1
+6074                 1
+1362                 1
+6754                 1
+2026-11-29 16:03:09,249 - INFO - After X_test:       PaperlessBilling
+185                  1
+2715                 1
+3825                 0
+1807                 0
+132                  0
+2026-11-29 16:03:09,250 - DEBUG - One Hot Encoding
+2026-11-29 16:03:09,250 - INFO - Before X_train:                   PaymentMethod
+2142               Mailed check
+1623  Bank transfer (automatic)
+6074           Electronic check
+1362           Electronic check
+6754  Bank transfer (automatic)
+2026-11-29 16:03:09,251 - INFO - Before X_test:                   PaymentMethod
+185            Electronic check
+2715  Bank transfer (automatic)
+3825               Mailed check
+1807           Electronic check
+132   Bank transfer (automatic)
+2026-11-29 16:03:09,252 - DEBUG - After One Hot Encoding
+2026-11-29 16:03:09,252 - INFO - After X_train:       PaymentMethod_Credit card (automatic)  ...  PaymentMethod_Mailed check
+2142                                  False  ...                        True
+1623                                  False  ...                       False
+6074                                  False  ...                       False
+1362                                  False  ...                       False
+6754                                  False  ...                       False
+
+[5 rows x 3 columns]
+2026-11-29 16:03:09,253 - INFO - After X_test:       PaymentMethod_Credit card (automatic)  ...  PaymentMethod_Mailed check
+185                                   False  ...                       False
+2715                                  False  ...                       False
+3825                                  False  ...                        True
+1807                                  False  ...                       False
+132                                   False  ...                       False
+
+[5 rows x 3 columns]
+2026-11-29 16:03:09,253 - INFO - Encoded X_train shape: (5634, 3)
+2026-11-29 16:03:09,253 - INFO - Encoded X_test shape: (1409, 3)

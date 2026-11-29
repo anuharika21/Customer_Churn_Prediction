@@ -1,0 +1,32 @@
+2026-11-29 16:20:56,311 - INFO - All Models Training Started
+2026-11-29 16:20:56,328 - INFO - Training KNN
+2026-11-29 16:20:56,387 - INFO - KNN | Accuracy: 0.7005 | Precision: 0.4596 | Recall: 0.7299 | F1: 0.5640 | AUC: 0.7718
+2026-11-29 16:20:56,388 - INFO - Training Naive Bayes
+2026-11-29 16:20:56,411 - INFO - Naive Bayes | Accuracy: 0.6643 | Precision: 0.4332 | Recall: 0.8583 | F1: 0.5758 | AUC: 0.8083
+2026-11-29 16:20:56,411 - INFO - Training Logistic Regression
+2026-11-29 16:20:56,477 - INFO - Logistic Regression | Accuracy: 0.7374 | Precision: 0.5034 | Recall: 0.7995 | F1: 0.6178 | AUC: 0.8402
+2026-11-29 16:20:56,477 - INFO - Training Decision Tree
+2026-11-29 16:20:56,535 - INFO - Decision Tree | Accuracy: 0.7289 | Precision: 0.4903 | Recall: 0.5401 | F1: 0.5140 | AUC: 0.6684
+2026-11-29 16:20:56,535 - INFO - Training Random Forest
+2026-11-29 16:20:57,133 - INFO - Random Forest | Accuracy: 0.7800 | Precision: 0.5874 | Recall: 0.5749 | F1: 0.5811 | AUC: 0.8253
+2026-11-29 16:20:57,133 - INFO - Training AdaBoost
+2026-11-29 16:20:57,731 - INFO - AdaBoost | Accuracy: 0.7445 | Precision: 0.5126 | Recall: 0.7594 | F1: 0.6121 | AUC: 0.8366
+2026-11-29 16:20:57,731 - INFO - Training Gradient Boosting
+2026-11-29 16:20:58,744 - INFO - Gradient Boosting | Accuracy: 0.7828 | Precision: 0.5756 | Recall: 0.6925 | F1: 0.6286 | AUC: 0.8411
+2026-11-29 16:20:58,744 - INFO - Training SVM
+2026-11-29 16:21:12,603 - INFO - SVM | Accuracy: 0.7551 | Precision: 0.5270 | Recall: 0.7567 | F1: 0.6213 | AUC: 0.8237
+2026-11-29 16:21:12,603 - INFO - Training XGBoost
+2026-11-29 16:21:12,862 - INFO - XGBoost | Accuracy: 0.7729 | Precision: 0.5584 | Recall: 0.6898 | F1: 0.6172 | AUC: 0.8415
+2026-11-29 16:21:12,868 - INFO - Model Comparison:
+              Model  Accuracy  Precision   Recall  F1 Score  ROC AUC
+            XGBoost  0.772889   0.558442 0.689840  0.617225 0.841547
+  Gradient Boosting  0.782825   0.575556 0.692513  0.628641 0.841083
+Logistic Regression  0.737402   0.503367 0.799465  0.617769 0.840244
+           AdaBoost  0.744500   0.512635 0.759358  0.612069 0.836555
+      Random Forest  0.779986   0.587432 0.574866  0.581081 0.825346
+                SVM  0.755145   0.527002 0.756684  0.621295 0.823664
+        Naive Bayes  0.664301   0.433198 0.858289  0.575785 0.808290
+                KNN  0.700497   0.459596 0.729947  0.564050 0.771768
+      Decision Tree  0.728886   0.490291 0.540107  0.513995 0.668382
+2026-11-29 16:21:12,875 - INFO - Best Model: XGBoost, AUC: 0.8415
+2026-11-29 16:21:18,698 - INFO - All Models Training Completed

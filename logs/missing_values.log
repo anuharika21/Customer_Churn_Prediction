@@ -1,0 +1,49 @@
+2026-11-29 16:03:08,929 - INFO - Mean Imputation
+2026-11-29 16:03:08,944 - INFO - Median Imputation
+2026-11-29 16:03:08,947 - INFO - Mode Imputation
+2026-11-29 16:03:08,949 - INFO - Random Sample Imputation
+2026-11-29 16:03:08,951 - INFO - KNN Imputation
+2026-11-29 16:03:08,958 - INFO - Iterative (MICE) Imputation
+2026-11-29 16:03:08,961 - INFO - Forward Fill Imputation started
+2026-11-29 16:03:08,962 - INFO - Before imputation X_train:
+TotalCharges    10
+dtype: int64
+2026-11-29 16:03:08,962 - INFO - Before imputation X_test:
+TotalCharges    1
+dtype: int64
+2026-11-29 16:03:08,962 - INFO - Forward Fill Imputation completed
+2026-11-29 16:03:08,963 - INFO - After imputation X_train:
+TotalCharges    0
+dtype: int64
+2026-11-29 16:03:08,963 - INFO - After imputation X_test:
+TotalCharges    0
+dtype: int64
+2026-11-29 16:03:08,964 - INFO - Backward Fill Imputation started
+2026-11-29 16:03:08,964 - INFO - Before imputation X_train:
+TotalCharges    10
+dtype: int64
+2026-11-29 16:03:08,965 - INFO - Before imputation X_test:
+TotalCharges    1
+dtype: int64
+2026-11-29 16:03:08,965 - INFO - Backward Fill Imputation completed
+2026-11-29 16:03:08,965 - INFO - After imputation X_train:
+TotalCharges    0
+dtype: int64
+2026-11-29 16:03:08,966 - INFO - After imputation X_test:
+TotalCharges    0
+dtype: int64
+2026-11-29 16:03:08,966 - INFO - Interpolation Imputation started
+2026-11-29 16:03:08,967 - INFO - Before imputation X_train:
+TotalCharges    10
+dtype: int64
+2026-11-29 16:03:08,967 - INFO - Before imputation X_test:
+TotalCharges    1
+dtype: int64
+2026-11-29 16:03:08,968 - INFO - Interpolation Imputation completed
+2026-11-29 16:03:08,968 - INFO - After imputation X_train:
+TotalCharges    0
+dtype: int64
+2026-11-29 16:03:08,969 - INFO - After imputation X_test:
+TotalCharges    0
+dtype: int64
+2026-11-29 16:03:08,969 - INFO - Random Sample Imputation

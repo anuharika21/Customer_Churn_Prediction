@@ -1,0 +1,18 @@
+2026-11-29 16:03:28,605 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (5634, 4)
+2026-11-29 16:03:28,606 - INFO - Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (1409, 4)
+2026-11-29 16:03:28,607 - INFO - Columns removed (constant): Index([], dtype='str')
+2026-11-29 16:03:28,609 - INFO - After Constant Technique: Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str')  --> (5634, 4)
+2026-11-29 16:03:28,609 - INFO - After Constant Technique: Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str')  --> (1409, 4)
+2026-11-29 16:03:28,610 - INFO - Columns removed (quasi-constant): Index([], dtype='str')
+2026-11-29 16:03:28,612 - INFO - After Quasi Constant Technique: Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str')  --> (5634, 4)
+2026-11-29 16:03:28,612 - INFO - After Quasi Constant Technique: Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str')  --> (1409, 4)
+2026-11-29 16:03:28,616 - INFO - After Chi-Square FS : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (5634, 4)
+2026-11-29 16:03:28,616 - INFO - Before hypothesis testing : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (5634, 4)
+2026-11-29 16:03:28,616 - INFO - Before hypothesis testing : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (1409, 4)
+2026-11-29 16:03:28,617 - INFO - SeniorCitizen | p-value = 0.000000
+2026-11-29 16:03:28,618 - INFO - tenure | p-value = 0.000000
+2026-11-29 16:03:28,618 - INFO - MonthlyCharges | p-value = 0.000000
+2026-11-29 16:03:28,619 - INFO - TotalCharges | p-value = 0.000000
+2026-11-29 16:03:28,619 - INFO - Features removed by hypothesis testing: []
+2026-11-29 16:03:28,620 - INFO - After hypothesis testing : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (5634, 4)
+2026-11-29 16:03:28,620 - INFO - After hypothesis testing : Index(['SeniorCitizen', 'tenure', 'MonthlyCharges', 'TotalCharges'], dtype='str') -> (1409, 4)

@@ -1,0 +1,546 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Churn Prediction</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f3f6fb;
+            color: #263445;
+            min-height: 100vh;
+        }
+
+        /* Header */
+
+        .header {
+            background: linear-gradient(135deg, #101d35, #173b50);
+            padding: 40px 20px 75px;
+            color: white;
+        }
+
+        .header-content {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(45, 212, 191, 0.15);
+            color: #5eead4;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .header p {
+            color: #c1d0df;
+            font-size: 14px;
+            line-height: 1.8;
+            max-width: 650px;
+        }
+
+        /* Main Container */
+
+        .container {
+            max-width: 1100px;
+            margin: -40px auto 50px;
+            padding: 0 20px;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 14px;
+            padding: 35px;
+            box-shadow: 0 10px 35px rgba(20, 40, 70, 0.09);
+        }
+
+        /* Section Heading */
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 25px;
+            padding-bottom: 17px;
+            border-bottom: 1px solid #e9edf3;
+        }
+
+        .section-number {
+            background: #e0f7f4;
+            color: #0f9f91;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 9px;
+            font-weight: 700;
+        }
+
+        .section-heading h2 {
+            font-size: 17px;
+            color: #172b43;
+        }
+
+        .section-heading p {
+            color: #8793a3;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        /* Form Grid */
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 25px;
+            margin-bottom: 38px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #34445a;
+        }
+
+        input, select {
+            width: 100%;
+            height: 46px;
+            padding: 0 14px;
+            border: 1px solid #dce3ec;
+            border-radius: 7px;
+            background: #fbfcfe;
+            color: #34445a;
+            font-family: inherit;
+            font-size: 13px;
+            outline: none;
+            transition: 0.2s;
+        }
+
+        input:focus, select:focus {
+            border-color: #14b8a6;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.12);
+        }
+
+        select {
+            cursor: pointer;
+        }
+
+        /* Prediction Button */
+
+        .button-container {
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        .predict-btn {
+            width: 100%;
+            max-width: 370px;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #0d9488, #0f766e);
+            color: white;
+            font-size: 15px;
+            font-weight: 700;
+            font-family: inherit;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .predict-btn:hover {
+            background: linear-gradient(135deg, #0f766e, #115e59);
+            transform: translateY(-2px);
+            box-shadow: 0 7px 18px rgba(13, 148, 136, 0.25);
+        }
+
+        /* Prediction Result */
+
+        .result-card {
+            margin-top: 25px;
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            border-left: 5px solid #0d9488;
+            box-shadow: 0 5px 20px rgba(20, 40, 70, 0.07);
+            text-align: center;
+        }
+
+        .result-card h2 {
+            color: #172b43;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .prediction-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0d9488;
+            margin-bottom: 12px;
+        }
+
+        .probability {
+            color: #64748b;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* Footer */
+
+        .footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+            padding: 25px 10px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 650px) {
+
+            .header {
+                padding: 30px 20px 60px;
+            }
+
+            .header h1 {
+                font-size: 25px;
+            }
+
+            .form-card {
+                padding: 22px 17px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .container {
+                padding: 0 12px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+        <div class="header-content">
+
+            <span class="tag">MACHINE LEARNING PROJECT</span>
+
+            <h1>Customer Churn Prediction</h1>
+
+            <p>
+                Predict customer retention patterns using machine learning.
+                Enter customer information below to identify the possibility
+                of customer churn and support better business decisions.
+            </p>
+
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main class="container">
+
+        <div class="form-card">
+
+            <form action="/predict" method="POST">
+
+
+                <!-- 01 Customer Information -->
+
+                <div class="section-heading">
+
+                    <div class="section-number">01</div>
+
+                    <div>
+                        <h2>Customer Information</h2>
+                        <p>Enter the customer's personal details</p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <select name="gender" required>
+                            <option value="Female">Female</option>
+                            <option value="Male">Male</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Senior Citizen</label>
+                        <select name="SeniorCitizen" required>
+                            <option value="0">No</option>
+                            <option value="1">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Partner</label>
+                        <select name="Partner" required>
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Dependents</label>
+                        <select name="Dependents" required>
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tenure (Months)</label>
+                        <input type="number" name="tenure" min="0" placeholder="Enter tenure" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Service</label>
+                        <select name="PhoneService" required>
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Multiple Lines</label>
+                        <select name="MultipleLines" required>
+                            <option value="No">No</option>
+                            <option value="No phone service">No phone service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- 02 Subscription and Services -->
+
+                <div class="section-heading">
+
+                    <div class="section-number">02</div>
+
+                    <div>
+                        <h2>Subscription & Services</h2>
+                        <p>Select the services used by the customer</p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Internet Service</label>
+                        <select name="InternetService" required>
+                            <option value="DSL">DSL</option>
+                            <option value="Fiber optic">Fiber optic</option>
+                            <option value="No">No</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Online Security</label>
+                        <select name="OnlineSecurity" required>
+                            <option value="No">No</option>
+                            <option value="No internet service">No internet service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Online Backup</label>
+                        <select name="OnlineBackup" required>
+                            <option value="No">No</option>
+                            <option value="No internet service">No internet service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Device Protection</label>
+                        <select name="DeviceProtection" required>
+                            <option value="No">No</option>
+                            <option value="No internet service">No internet service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tech Support</label>
+                        <select name="TechSupport" required>
+                            <option value="No">No</option>
+                            <option value="No internet service">No internet service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Streaming TV</label>
+                        <select name="StreamingTV" required>
+                            <option value="No">No</option>
+                            <option value="No internet service">No internet service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Streaming Movies</label>
+                        <select name="StreamingMovies" required>
+                            <option value="No">No</option>
+                            <option value="No internet service">No internet service</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Contract</label>
+                        <select name="Contract" required>
+                            <option value="Month-to-month">Month-to-month</option>
+                            <option value="One year">One year</option>
+                            <option value="Two year">Two year</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- 03 Billing Information -->
+
+                <div class="section-heading">
+
+                    <div class="section-number">03</div>
+
+                    <div>
+                        <h2>Billing Information</h2>
+                        <p>Provide the customer's billing details</p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Paperless Billing</label>
+                        <select name="PaperlessBilling" required>
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Payment Method</label>
+                        <select name="PaymentMethod" required>
+                            <option value="Bank transfer (automatic)">Bank transfer (automatic)</option>
+                            <option value="Credit card (automatic)">Credit card (automatic)</option>
+                            <option value="Electronic check">Electronic check</option>
+                            <option value="Mailed check">Mailed check</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Monthly Charges</label>
+                        <input type="number" name="MonthlyCharges" step="any" min="0" placeholder="Enter monthly charges" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Total Charges</label>
+                        <input type="number" name="TotalCharges" step="any" min="0" placeholder="Enter total charges" required>
+                    </div>
+
+                </div>
+
+
+                <!-- Predict Button -->
+
+                <div class="button-container">
+
+                    <button type="submit" class="predict-btn">
+                        Predict Customer Churn →
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+        <!-- Prediction Result -->
+
+        {% if prediction_text %}
+
+        <div class="result-card">
+
+            <h2>Prediction Result</h2>
+
+            <div class="prediction-text">
+                {{ prediction_text }}
+            </div>
+
+            {% if churn_probability is defined and churn_probability is not none %}
+
+            <p class="probability">
+                Churn Probability:
+                <strong>{{ churn_probability }}%</strong>
+            </p>
+
+            {% endif %}
+
+        </div>
+
+        {% endif %}
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+        Customer Churn Prediction | Machine Learning Project
+    </footer>
+
+</body>
+</html>
+```

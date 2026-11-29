@@ -1,0 +1,8 @@
+2026-11-29 16:03:28,623 - INFO - Checking class imbalance
+2026-11-29 16:03:28,624 - INFO - Class 0 (No) : 4138
+2026-11-29 16:03:28,624 - INFO - Class 1 (Yes): 1496
+2026-11-29 16:03:28,624 - INFO - Imbalance Ratio: 2.77
+2026-11-29 16:03:28,624 - INFO - Applying SMOTE for data balancing
+2026-11-29 16:03:28,750 - INFO - After SMOTE:
+2026-11-29 16:03:28,751 - INFO - Class 0 (No) : 4138
+2026-11-29 16:03:28,752 - INFO - Class 1 (Yes): 4138

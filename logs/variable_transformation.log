@@ -1,0 +1,702 @@
+2026-11-29 16:03:08,973 - INFO - Log Transformation
+2026-11-29 16:03:08,974 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:08,975 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:08,975 - INFO - Log Transformation Completed
+2026-11-29 16:03:08,976 - INFO - After X_train Data :         tenure
+2142  3.091042
+1623  4.007333
+6074  0.693147
+1362  1.609438
+6754  0.000000
+2026-11-29 16:03:08,977 - INFO - After X_test Data :         tenure
+185   0.693147
+2715  3.737670
+3825  3.970292
+1807  0.693147
+132   4.219508
+2026-11-29 16:03:08,978 - INFO - Boxcox Transformation
+2026-11-29 16:03:08,979 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:08,979 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:08,980 - INFO - Boxcox Transformation Completed
+2026-11-29 16:03:08,980 - INFO - After X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:08,981 - INFO - After X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:08,982 - INFO - Yeojohnson Transformation
+2026-11-29 16:03:08,982 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:08,983 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,009 - INFO - Yeojohnson Transformation Completed
+2026-11-29 16:03:09,010 - INFO - After X_train Data :      tenure
+0 -0.213935
+1  0.901579
+2 -1.654653
+3 -1.276377
+4 -1.853109
+2026-11-29 16:03:09,011 - INFO - After X_test Data :      tenure
+0 -1.654653
+1  0.524205
+2  0.846984
+3 -1.654653
+4  1.232503
+2026-11-29 16:03:09,012 - INFO - Quantile Transformation
+2026-11-29 16:03:09,013 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,014 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,017 - INFO - Quantile Transformation Completed
+2026-11-29 16:03:09,018 - INFO - After X_train Data :         tenure
+2142 -0.223916
+1623  0.636387
+6074 -1.705570
+1362 -0.999986
+6754 -5.199338
+2026-11-29 16:03:09,018 - INFO - After X_test Data :      tenure
+0 -1.705570
+1  0.287442
+2  0.582009
+3 -1.705570
+4  1.157061
+2026-11-29 16:03:09,019 - INFO - Reciprocal Transformation
+2026-11-29 16:03:09,020 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,020 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,021 - INFO - Reciprocal Transformation Completed
+2026-11-29 16:03:09,021 - INFO - After X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,021 - INFO - After X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,022 - INFO - Square Root Transformation
+2026-11-29 16:03:09,023 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,023 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,024 - INFO - Square Root Transformation Completed
+2026-11-29 16:03:09,024 - INFO - After X_train Data :         tenure
+2142  4.582576
+1623  7.348469
+6074  1.000000
+1362  2.000000
+6754  0.000000
+2026-11-29 16:03:09,025 - INFO - After X_test Data :         tenure
+185   1.000000
+2715  6.403124
+3825  7.211103
+1807  1.000000
+132   8.185353
+2026-11-29 16:03:09,026 - INFO - Cube Root Transformation
+2026-11-29 16:03:09,026 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,027 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,027 - INFO - Cube Root Transformation Completed
+2026-11-29 16:03:09,028 - INFO - After X_train Data :         tenure
+2142  2.758924
+1623  3.779763
+6074  1.000000
+1362  1.587401
+6754  0.000000
+2026-11-29 16:03:09,029 - INFO - After X_test Data :         tenure
+185   1.000000
+2715  3.448217
+3825  3.732511
+1807  1.000000
+132   4.061548
+2026-11-29 16:03:09,029 - INFO - Exponential Transformation
+2026-11-29 16:03:09,030 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,030 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,031 - INFO - Exponential Transformation Completed
+2026-11-29 16:03:09,032 - INFO - After X_train Data :             tenure
+2142  22026.465795
+1623  22026.465795
+6074      2.718282
+1362     54.598150
+6754      1.000000
+2026-11-29 16:03:09,032 - INFO - After X_test Data :             tenure
+185       2.718282
+2715  22026.465795
+3825  22026.465795
+1807      2.718282
+132   22026.465795
+2026-11-29 16:03:09,033 - INFO - Boxcox Transformation
+2026-11-29 16:03:09,034 - INFO - Before X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,034 - INFO - Before X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,034 - INFO - Boxcox Transformation Completed
+2026-11-29 16:03:09,034 - INFO - After X_train Data :       tenure
+2142      21
+1623      54
+6074       1
+1362       4
+6754       0
+2026-11-29 16:03:09,035 - INFO - After X_test Data :       tenure
+185        1
+2715      41
+3825      52
+1807       1
+132       67
+2026-11-29 16:03:09,036 - INFO - Log Transformation
+2026-11-29 16:03:09,036 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,036 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,037 - INFO - Log Transformation Completed
+2026-11-29 16:03:09,037 - INFO - After X_train Data :       MonthlyCharges
+2142        4.187379
+1623        4.587006
+6074        3.196630
+1362        4.265493
+6754        4.141546
+2026-11-29 16:03:09,038 - INFO - After X_test Data :       MonthlyCharges
+185         3.250374
+2715        3.267666
+3825        3.013081
+1807        4.348341
+132         3.942552
+2026-11-29 16:03:09,039 - INFO - Boxcox Transformation
+2026-11-29 16:03:09,039 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,039 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,062 - INFO - Boxcox Transformation Completed
+2026-11-29 16:03:09,063 - INFO - After X_train Data :       MonthlyCharges
+2142       50.178569
+1623       73.450016
+6074       18.925476
+1362       54.078157
+6754       48.018096
+2026-11-29 16:03:09,064 - INFO - After X_test Data :       MonthlyCharges
+185        19.988521
+2715       20.341893
+3825       15.667418
+1807       58.533454
+132        39.629635
+2026-11-29 16:03:09,065 - INFO - Yeojohnson Transformation
+2026-11-29 16:03:09,066 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,067 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,084 - INFO - Yeojohnson Transformation Completed
+2026-11-29 16:03:09,085 - INFO - After X_train Data :    MonthlyCharges
+0        0.016692
+1        1.067081
+2       -1.385703
+3        0.192437
+4       -0.080621
+2026-11-29 16:03:09,086 - INFO - After X_test Data :    MonthlyCharges
+0       -1.338263
+1       -1.322487
+2       -1.530909
+3        0.393370
+4       -0.458043
+2026-11-29 16:03:09,087 - INFO - Quantile Transformation
+2026-11-29 16:03:09,087 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,088 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,091 - INFO - Quantile Transformation Completed
+2026-11-29 16:03:09,092 - INFO - After X_train Data :       MonthlyCharges
+2142       -0.147316
+1623        0.995273
+6074       -0.963839
+1362       -0.018820
+6754       -0.184216
+2026-11-29 16:03:09,093 - INFO - After X_test Data :    MonthlyCharges
+0       -0.879040
+1       -0.816150
+2       -2.063775
+3        0.194650
+4       -0.425228
+2026-11-29 16:03:09,094 - INFO - Reciprocal Transformation
+2026-11-29 16:03:09,095 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,096 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,096 - INFO - Reciprocal Transformation Completed
+2026-11-29 16:03:09,097 - INFO - After X_train Data :       MonthlyCharges
+2142        0.015420
+1623        0.010288
+6074        0.042644
+1362        0.014245
+6754        0.016155
+2026-11-29 16:03:09,098 - INFO - After X_test Data :       MonthlyCharges
+185         0.040323
+2715        0.039604
+3825        0.051680
+1807        0.013098
+132         0.019782
+2026-11-29 16:03:09,099 - INFO - Square Root Transformation
+2026-11-29 16:03:09,099 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,100 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,100 - INFO - Square Root Transformation Completed
+2026-11-29 16:03:09,100 - INFO - After X_train Data :       MonthlyCharges
+2142        8.052950
+1623        9.859006
+6074        4.842520
+1362        8.378544
+6754        7.867655
+2026-11-29 16:03:09,101 - INFO - After X_test Data :       MonthlyCharges
+185         4.979960
+2715        5.024938
+3825        4.398863
+1807        8.737849
+132         7.109852
+2026-11-29 16:03:09,102 - INFO - Cube Root Transformation
+2026-11-29 16:03:09,102 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,103 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,103 - INFO - Cube Root Transformation Completed
+2026-11-29 16:03:09,104 - INFO - After X_train Data :       MonthlyCharges
+2142        4.017631
+1623        4.597857
+6074        2.862294
+1362        4.125207
+6754        3.955763
+2026-11-29 16:03:09,104 - INFO - After X_test Data :       MonthlyCharges
+185         2.916199
+2715        2.933732
+3825        2.684687
+1807        4.242316
+132         3.697490
+2026-11-29 16:03:09,105 - INFO - Exponential Transformation
+2026-11-29 16:03:09,106 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,106 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,107 - INFO - Exponential Transformation Completed
+2026-11-29 16:03:09,107 - INFO - After X_train Data :       MonthlyCharges
+2142    22026.465795
+1623    22026.465795
+6074    22026.465795
+1362    22026.465795
+6754    22026.465795
+2026-11-29 16:03:09,108 - INFO - After X_test Data :       MonthlyCharges
+185     22026.465795
+2715    22026.465795
+3825    22026.465795
+1807    22026.465795
+132     22026.465795
+2026-11-29 16:03:09,109 - INFO - Quantile Transformation
+2026-11-29 16:03:09,109 - INFO - Before X_train Data :       MonthlyCharges
+2142           64.85
+1623           97.20
+6074           23.45
+1362           70.20
+6754           61.90
+2026-11-29 16:03:09,110 - INFO - Before X_test Data :       MonthlyCharges
+185            24.80
+2715           25.25
+3825           19.35
+1807           76.35
+132            50.55
+2026-11-29 16:03:09,113 - INFO - Quantile Transformation Completed
+2026-11-29 16:03:09,113 - INFO - After X_train Data :       MonthlyCharges
+2142       -0.147316
+1623        0.995273
+6074       -0.963839
+1362       -0.018820
+6754       -0.184216
+2026-11-29 16:03:09,114 - INFO - After X_test Data :    MonthlyCharges
+0       -0.879040
+1       -0.816150
+2       -2.063775
+3        0.194650
+4       -0.425228
+2026-11-29 16:03:09,115 - INFO - Log Transformation
+2026-11-29 16:03:09,115 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,116 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,116 - INFO - Log Transformation Completed
+2026-11-29 16:03:09,117 - INFO - After X_train Data :       TotalCharges
+2142      7.198782
+1623      8.542949
+6074      3.196630
+1362      5.476254
+6754      5.540871
+2026-11-29 16:03:09,117 - INFO - After X_test Data :       TotalCharges
+185       3.250374
+2715      6.905202
+3825      6.939932
+1807      4.348341
+132       8.089820
+2026-11-29 16:03:09,118 - INFO - Boxcox Transformation
+2026-11-29 16:03:09,119 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,119 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,136 - INFO - Boxcox Transformation Completed
+2026-11-29 16:03:09,137 - INFO - After X_train Data :       TotalCharges
+2142     20.844750
+1623     31.053016
+6074      4.861973
+1362     11.984660
+6754     12.251528
+2026-11-29 16:03:09,138 - INFO - After X_test Data :       TotalCharges
+185       4.988773
+2715     19.046062
+3825     19.251855
+1807      7.963561
+132      27.211777
+2026-11-29 16:03:09,139 - INFO - Yeojohnson Transformation
+2026-11-29 16:03:09,140 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,140 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,162 - INFO - Yeojohnson Transformation Completed
+2026-11-29 16:03:09,163 - INFO - After X_train Data :    TotalCharges
+0     -0.021424
+1      1.170899
+2     -1.883934
+3     -1.057138
+4     -1.025957
+2026-11-29 16:03:09,164 - INFO - After X_test Data :    TotalCharges
+0     -1.869473
+1     -0.231667
+2     -0.207610
+3     -1.526080
+4      0.722429
+2026-11-29 16:03:09,165 - INFO - Quantile Transformation
+2026-11-29 16:03:09,166 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,166 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,170 - INFO - Quantile Transformation Completed
+2026-11-29 16:03:09,170 - INFO - After X_train Data :       TotalCharges
+2142     -0.040869
+1623      1.024347
+6074     -2.018448
+1362     -0.903227
+6754     -0.880673
+2026-11-29 16:03:09,171 - INFO - After X_test Data :    TotalCharges
+0     -1.990403
+1     -0.230866
+2     -0.209420
+3     -1.357204
+4      0.555980
+2026-11-29 16:03:09,172 - INFO - Reciprocal Transformation
+2026-11-29 16:03:09,172 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,173 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,173 - INFO - Reciprocal Transformation Completed
+2026-11-29 16:03:09,174 - INFO - After X_train Data :       TotalCharges
+2142      0.000748
+1623      0.000195
+6074      0.042644
+1362      0.004203
+6754      0.003939
+2026-11-29 16:03:09,174 - INFO - After X_test Data :       TotalCharges
+185       0.040323
+2715      0.001004
+3825      0.000969
+1807      0.013098
+132       0.000307
+2026-11-29 16:03:09,175 - INFO - Square Root Transformation
+2026-11-29 16:03:09,176 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,176 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,176 - INFO - Square Root Transformation Completed
+2026-11-29 16:03:09,177 - INFO - After X_train Data :       TotalCharges
+2142     36.562276
+1623     71.620179
+6074      4.842520
+1362     15.425628
+6754     15.934240
+2026-11-29 16:03:09,177 - INFO - After X_test Data :       TotalCharges
+185       4.979960
+2715     31.566596
+3825     32.120087
+1807      8.737849
+132      57.097285
+2026-11-29 16:03:09,178 - INFO - Cube Root Transformation
+2026-11-29 16:03:09,179 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,179 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,180 - INFO - Cube Root Transformation Completed
+2026-11-29 16:03:09,180 - INFO - After X_train Data :       TotalCharges
+2142     11.015955
+1623     17.246075
+6074      2.862294
+1362      6.196720
+6754      6.332194
+2026-11-29 16:03:09,181 - INFO - After X_test Data :       TotalCharges
+185       2.916199
+2715      9.988153
+3825     10.104569
+1807      4.242316
+132      14.827809
+2026-11-29 16:03:09,182 - INFO - Exponential Transformation
+2026-11-29 16:03:09,182 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,183 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,183 - INFO - Exponential Transformation Completed
+2026-11-29 16:03:09,184 - INFO - After X_train Data :       TotalCharges
+2142  22026.465795
+1623  22026.465795
+6074  22026.465795
+1362  22026.465795
+6754  22026.465795
+2026-11-29 16:03:09,184 - INFO - After X_test Data :       TotalCharges
+185   22026.465795
+2715  22026.465795
+3825  22026.465795
+1807  22026.465795
+132   22026.465795
+2026-11-29 16:03:09,185 - INFO - Quantile Transformation
+2026-11-29 16:03:09,186 - INFO - Before X_train Data :       TotalCharges
+2142       1336.80
+1623       5129.45
+6074         23.45
+1362        237.95
+6754        253.90
+2026-11-29 16:03:09,186 - INFO - Before X_test Data :       TotalCharges
+185          24.80
+2715        996.45
+3825       1031.70
+1807         76.35
+132        3260.10
+2026-11-29 16:03:09,189 - INFO - Quantile Transformation Completed
+2026-11-29 16:03:09,190 - INFO - After X_train Data :       TotalCharges
+2142     -0.040869
+1623      1.024347
+6074     -2.018448
+1362     -0.903227
+6754     -0.880673
+2026-11-29 16:03:09,190 - INFO - After X_test Data :    TotalCharges
+0     -1.990403
+1     -0.230866
+2     -0.209420
+3     -1.357204
+4      0.555980
