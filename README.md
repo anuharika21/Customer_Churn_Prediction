@@ -6,7 +6,7 @@
   <p><b>Machine Learning | Python | Flask | HTML | Render</b></p>
 
   <p>
-   <a href="https://customer-churn-prediction-uoqi.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
+   <a href="https://customer-churn-prediction-1-bw2j.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo</a>
   </p>
 
 </div>
